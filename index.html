@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo App Save Data</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container bg-animation">
+        <div class="content">   
+            <h1>Todo App Save Data</h1>
+            <form onsubmit="Create_Todo(event)">
+                <input type="text" id="todo-input" placeholder="Enter a new todo" required>
+                <button type="submit">Add Todo</button>
+                <button onclick="localStorage.removeItem('todos')">Remove Data</button>
+            </form>
+             <div class="output">
+
+             </div>
+        </div>
+    </div>
+    <script src="script.mjs"></script>
+</body>
+</html>
